@@ -7,21 +7,34 @@
 ## 2. [Feature Breakdown](feature-breakdown.md)
 
 ### A. [Integrated Writing Environment (IWE)](iwe-details.md)
-   - Details about IWE features and benefits.
+   - What is an IWE?
 
-### B. [Effortless Collaboration](collaboration-details.md)
-   - Details on version control and collaborative writing.
+### B. [Collaboration](collaboration-details.md)
+   - Git
 
-### C. [Versatile Syntax Support](syntax-support.md)
-   - Detailed syntax support for various writing formats.
+### C. [Syntax Support](syntax-support.md)
+   - LaTeX
+   - Makdown
+   - Org-mode
+   - Fountain
 
-### D. [Flawless Composition](composition-details.md)
-   - Information about writing tools integration.
+### D. [Composition](composition-details.md)
+   - Language Tool
+   - Spell-check
+   - Grammar 
+   - Thesaurus 
+   - Dictionary 
 
 ### E. [Built-in Translator](translator-details.md)
-   - Explanation of translation functionalities.
+   - Built-in Translation Services 
 
 ## 3. [Usage and Customization](usage-customization.md)
+  - OVIWrite Structure
+  - Important Files
+  - A simple explanation of the code
+  - Plugins 
+    - Lazy.nvim
+    - How to add a plugin
 
 ### A. [Keyboard Shortcuts and Features](keyboard-shortcuts.md)
    - Overview of essential shortcuts and functionalities.
