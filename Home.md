@@ -2,7 +2,7 @@
 
 ## 1. [Installation Guide](installation.md)
 
-## 2. [Feature Breakdown](feature-breakdown.md)
+## 2. Feature Breakdown
 
 ### A. [Integrated Writing Environment (IWE)](iwe-details.md)
    - What is an IWE?
