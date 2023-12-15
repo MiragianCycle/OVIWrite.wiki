@@ -5,11 +5,7 @@
 ## 2. Feature Breakdown
 
 ### A. [Integrated Writing Environment (IWE)](iwe-details.md)
-   - What is an IWE?
-
-### B. [Collaboration](collaboration-details.md)
-   - Git
-
+### B. [Version Control](version-control.md)
 ### C. [Syntax Support](syntax-support.md)
    - LaTeX
    - Makdown
