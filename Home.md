@@ -7,11 +7,6 @@
 ### A. [Integrated Writing Environment (IWE)](iwe-details.md)
 ### B. [Version Control](version-control.md)
 ### C. [Syntax Support](syntax-support.md)
-   - LaTeX
-   - Makdown
-   - Org-mode
-   - Fountain
-
 ### D. [Composition](composition-details.md)
    - Language Tool
    - Spell-check
