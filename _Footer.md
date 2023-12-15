@@ -1,1 +1,1 @@
-Made with ❤️ by [Theena's site](https://theena.net)
+Made with ❤️ by [Theena Kumaragurunathan](https://theena.net)
