@@ -146,12 +146,32 @@ Ensure that the downloaded software versions are compatible with your Windows sy
 
 ## Android
 
-1. **Install Termux:** 
-   - Access the Google Play Store and download Termux, a terminal emulator for Android.
+## Android Installation Steps
 
-2. **Terminal Setup:**
-   - Open Termux and follow any initial setup instructions provided.
-   - Use Termux's package manager to install required dependencies, such as NeoVim, Git, and others.
+### Using Termux from F-Droid
+
+1. **Download Termux from F-Droid:**
+   - Open F-Droid, an open-source app store alternative available for Android.
+   - Search for Termux and download the app.
+   - F-Droid often hosts the latest community-maintained versions, ensuring you have access to the most recent Termux release.
+
+2. **Terminal Setup in Termux:**
+   - Open Termux and follow any initial setup instructions provided by the app.
+   - Use Termux's package manager to install required dependencies:
+     ```shell
+     pkg install nodejs python git neovim fzf ripgrep pandoc wget
+     pip3 install neovim-remote
+     pip3 install pynvim
+     ```
+   - Additional steps may include setting up a LaTeX compiler for document processing.
 
 3. **Configuration Check:**
-   - Launch NeoVim within Termux and perform necessary configuration checks to ensure proper setup.
+   - After installing the necessary packages, verify the setup by launching Neovim within Termux and checking the versions of installed software:
+     ```shell
+     nvim --version
+     node --version
+     python --version
+     git --version
+     ```
+
+Using Termux from F-Droid ensures access to the latest community-maintained versions and allows installation of necessary software packages directly from the terminal on your Android device. Always verify the sources and compatibility of software before installation.
