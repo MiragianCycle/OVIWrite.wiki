@@ -98,16 +98,51 @@ Please note that the package names might slightly differ depending on the specif
 
 ## Windows
 
-1. **Package Manager for Windows:**
-   - Install a package manager suitable for Windows, such as Chocolatey or scoop.
-   - Detailed instructions for package manager installation on Windows will be provided soon.
+## Windows Installation Steps
+
+### PowerShell
+
+1. **Install Chocolatey:**
+   - Open PowerShell as an administrator.
+   - Run the following command to install Chocolatey (package manager for Windows):
+     ```shell
+     Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
+     ```
+
+2. **Install Required Software:**
+   - Once Chocolatey is installed, use it to install necessary dependencies:
+     ```shell
+     choco install nodejs python git ripgrep pandoc neovim python3 wget
+     pip3 install neovim-remote
+     pip3 install pynvim
+     ```
+   - Additional steps may include installing a LaTeX compiler for document processing.
+
+### Command Prompt (cmd)
+
+1. **Manual Installation:**
+   - Open Command Prompt as an administrator.
 
 2. **Download Required Software:**
-   - Once the package manager is set up, download and install necessary dependencies (NeoVim, Git, Python, etc.).
+   - Download and install required software manually:
+     - Node.js: Visit [Node.js website](https://nodejs.org/) and download the installer.
+     - Python: Visit [Python website](https://www.python.org/) and download the installer.
+     - Git: Visit [Git website](https://git-scm.com/) and download the installer.
+     - Neovim, ripgrep, pandoc: Download from their respective websites and install.
 
 3. **Configuration Check:**
-   - Reboot your machine and launch NeoVim.
-   - Execute `checkhealth` within NeoVim to ensure the setup is complete.
+   - After installation, verify the setup by launching Neovim and checking the versions of installed software:
+     ```shell
+     nvim --version
+     node --version
+     python --version
+     git --version
+     ```
+
+Please note that installing software manually through Command Prompt might involve downloading installers from various websites and running them individually. This process could vary based on the specific software versions and installation methods available for Windows.
+
+Ensure that the downloaded software versions are compatible with your Windows system architecture (32-bit or 64-bit). Always download software from official sources to avoid security risks.
+
 
 ## Android
 
