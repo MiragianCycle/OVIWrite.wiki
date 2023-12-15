@@ -11,6 +11,73 @@
      ```
    - For Linux: Use your system's package manager or follow specific instructions provided by your distribution.
 
+## Linux Package Manager Installation
+
+For different Linux distributions, use the respective package managers to install required dependencies.
+
+### Debian-based (e.g., Ubuntu)
+
+**Update Package Lists:**
+   - Open the terminal and update the package lists:
+     ```shell
+     sudo apt update
+     ```
+
+**Install Dependencies:**
+   - Install necessary packages using apt:
+     ```shell
+     sudo apt install nodejs python3 neovim git fzf ripgrep pandoc npm wget
+     sudo pip3 install neovim-remote
+     pip3 install --user pynvim
+     ```
+**Additional steps may include installing LaTeX for document processing:
+     ```shell
+     sudo apt install texlive-full # For LaTeX support
+     ```
+
+### Arch-based (e.g., Arch Linux)
+
+**Update Package Lists:**
+   - Open a terminal and update the package lists:
+     ```shell
+     sudo pacman -Syu
+     ```
+
+**Install Dependencies:**
+   - Use pacman to install necessary packages:
+     ```shell
+     sudo pacman -S nodejs python neovim git fzf ripgrep pandoc npm wget
+     sudo pip3 install neovim-remote
+     pip3 install --user pynvim
+     ```
+   - Additional steps may include installing LaTeX for document processing:
+     ```shell
+     sudo pacman -S texlive-most # For LaTeX support
+     ```
+
+### Fedora-based (e.g., Fedora)
+
+**Update Package Lists:**
+   - Open a terminal and update the package lists:
+     ```shell
+     sudo dnf update
+     ```
+
+**Install Dependencies:**
+   - Use dnf to install necessary packages:
+     ```shell
+     sudo dnf install nodejs python3 neovim git fzf ripgrep pandoc npm wget
+     sudo pip3 install neovim-remote
+     pip3 install --user pynvim
+     ```
+   - Additional steps may include installing LaTeX for document processing:
+     ```shell
+     sudo dnf install texlive-scheme-full # For LaTeX support
+     ```
+
+Please note that the package names might slightly differ depending on the specific distributions or repository configurations. Adjust the commands accordingly based on the package names available in the respective package managers.
+
+
 3. **Install Dependencies:**
    - Update Homebrew (MacOS) or the package manager (Linux) using:
      ```shell
