@@ -13,7 +13,6 @@
 
 ## Linux Package Manager Installation
 
-For different Linux distributions, use the respective package managers to install required dependencies.
 
 ### Debian-based (e.g., Ubuntu)
 
@@ -30,6 +29,7 @@ For different Linux distributions, use the respective package managers to instal
      sudo pip3 install neovim-remote
      pip3 install --user pynvim
      ```
+
 **Additional steps may include installing LaTeX for document processing:
      ```shell
      sudo apt install texlive-full # For LaTeX support
