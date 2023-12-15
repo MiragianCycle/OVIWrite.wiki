@@ -1,6 +1,4 @@
-**Welcome to the OVIWrite wiki!**
-
-# A Writer's NeoVim Wiki
+# *A Writer's NeoVim Wiki*
 
 ## Home
 - Brief overview of the project and its goals.
