@@ -1,8 +1,6 @@
 # OVIWrite Feature Overview
 
 ## 1. [Installation Guide](installation.md)
-   - Detailed steps for installation on various platforms.
-   - Dependencies and system requirements.
 
 ## 2. [Feature Breakdown](feature-breakdown.md)
 
