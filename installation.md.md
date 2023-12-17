@@ -30,7 +30,7 @@
      pip3 install --user pynvim
      ```
 
-**Additional steps may include installing LaTeX for document processing:
+   - Additional steps may include installing LaTeX for document processing:
      ```shell
      sudo apt install texlive-full # For LaTeX support
      ```
