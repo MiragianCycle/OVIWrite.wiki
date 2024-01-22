@@ -86,7 +86,7 @@ Please note that the package names might slightly differ depending on the specif
      ```
    - Install required packages:
      ```shell
-     brew install node python nvim git fzf ripgrep pandoc npm wget
+     brew install gcc node python nvim git fzf ripgrep pandoc npm wget
      sudo pip3 install neovim-remote
      pip3 install --user pynvim
      ```
