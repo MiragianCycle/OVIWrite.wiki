@@ -159,7 +159,7 @@ Ensure that the downloaded software versions are compatible with your Windows sy
    - Open Termux and follow any initial setup instructions provided by the app.
    - Use Termux's package manager to install required dependencies:
      ```shell
-     pkg install nodejs python git neovim fzf ripgrep pandoc wget
+     pkg install clang nodejs python git neovim fzf ripgrep pandoc wget
      pip3 install neovim-remote
      pip3 install pynvim
      ```
